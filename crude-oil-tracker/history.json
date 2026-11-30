@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "updated_at": "2026-11-25T04:59:27Z",
-    "wti": {
-      "close": 80.71,
-      "prev": 82.05,
-      "chg_pct": -1.63,
-      "chg_abs": -1.34,
-      "drop_streak": 1,
-      "ma20_dev": -8.8,
-      "range_pos": 2.3,
-      "volume_ratio": 0.06,
-      "reasons": [
-        "较前一交易日下跌 1.63%（-1.34 美元）。",
-        "当前价格低于 20 日均线约 8.8%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 87.48,
-      "prev": 91.4,
-      "chg_pct": -4.29,
-      "chg_abs": -3.92,
-      "drop_streak": 1,
-      "ma20_dev": -9.39,
-      "range_pos": 0.0,
-      "volume_ratio": 0.03,
-      "reasons": [
-        "较前一交易日下跌 4.29%（-3.92 美元）。",
-        "当前价格低于 20 日均线约 9.4%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "S&P 500 Target: Wall Street Split On How The Benchmark Index Will Move In 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-target-wall-street-044316801.html"
-      },
-      {
-        "title": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-mostly-decline-ai-040526833.html"
-      },
-      {
-        "title": "Venezuela reveals $237.5 billion debt pile in key step towards restructuring",
-        "link": "https://finance.yahoo.com/economy/articles/venezuela-unveils-long-awaited-economic-144315427.html"
-      },
-      {
-        "title": "Nvidia’s Rebound, Falling Oil And A Strong Dollar: Three Signals Complicating The Fed’s December Decision",
-        "link": "https://finance.yahoo.com/economy/policy/articles/nvidia-rebound-falling-oil-strong-020932908.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-26",
     "updated_at": "2026-11-26T04:18:00Z",
     "wti": {
@@ -262,6 +208,60 @@
       {
         "title": "NIO And 2 Other Top EV Stocks",
         "link": "https://finance.yahoo.com/energy/articles/nio-2-other-top-ev-001507883.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "updated_at": "2026-11-30T03:39:02Z",
+    "wti": {
+      "close": 83.82,
+      "prev": 83.08,
+      "chg_pct": 0.89,
+      "chg_abs": 0.74,
+      "drop_streak": 0,
+      "ma20_dev": -3.31,
+      "range_pos": 15.2,
+      "volume_ratio": 0.04,
+      "reasons": [
+        "较前一交易日上涨 0.89%（+0.74 美元）。",
+        "当前价格低于 20 日均线约 3.3%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 91.5,
+      "prev": 95.44,
+      "chg_pct": -4.13,
+      "chg_abs": -3.94,
+      "drop_streak": 1,
+      "ma20_dev": -3.3,
+      "range_pos": 7.5,
+      "volume_ratio": 0.03,
+      "reasons": [
+        "较前一交易日下跌 4.13%（-3.94 美元）。",
+        "当前价格低于 20 日均线约 3.3%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
+        "link": "https://finance.yahoo.com/energy/articles/oil-heads-first-monthly-drop-014747706.html"
+      },
+      {
+        "title": "Oil Prices Mixed; May Be Buoyed by Supply Concerns",
+        "link": "https://finance.yahoo.com/m/eb79fb5e-734f-37de-b824-c841584d71ee/oil-prices-mixed%3B-may-be.html"
+      },
+      {
+        "title": "Transformer Market Size to Reach USD 107.6 Billion by 2032, Driven by Renewable Energy Connections and Rising Data Center Demand, Says Mordor Intelligence",
+        "link": "https://finance.yahoo.com/energy/articles/transformer-market-size-reach-usd-010000034.html"
+      },
+      {
+        "title": "Nikkei Rises 1.5%, Led by Chip Stocks",
+        "link": "https://finance.yahoo.com/m/20d34d54-2e24-3769-8474-166f3eb20ae1/nikkei-rises-1.5%25%2C-led-by.html"
       }
     ]
   }
