@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "updated_at": "2026-11-26T04:18:00Z",
-    "wti": {
-      "close": 84.36,
-      "prev": 83.68,
-      "chg_pct": 0.81,
-      "chg_abs": 0.68,
-      "drop_streak": 0,
-      "ma20_dev": -3.88,
-      "range_pos": 17.5,
-      "volume_ratio": 0.04,
-      "reasons": [
-        "较前一交易日上涨 0.81%（+0.68 美元）。",
-        "当前价格低于 20 日均线约 3.9%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 91.11,
-      "prev": 94.61,
-      "chg_pct": -3.7,
-      "chg_abs": -3.5,
-      "drop_streak": 1,
-      "ma20_dev": -4.81,
-      "range_pos": 6.2,
-      "volume_ratio": 0.04,
-      "reasons": [
-        "较前一交易日下跌 3.70%（-3.50 美元）。",
-        "当前价格低于 20 日均线约 4.8%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Oil little changed as Hormuz attacks threaten rebound in Gulf crude shipments",
-        "link": "https://finance.yahoo.com/energy/articles/oil-little-changed-hormuz-attacks-031718598.html"
-      },
-      {
-        "title": "Oil rises on supply concerns as Iran claims mine strikes on ships",
-        "link": "https://finance.yahoo.com/energy/articles/oil-rises-supply-concerns-iran-030849858.html"
-      },
-      {
-        "title": "BOJ policymaker signals chance of faster-pace interest rate hikes",
-        "link": "https://finance.yahoo.com/economy/policy/articles/bojs-tamura-signals-chance-faster-013537147.html"
-      },
-      {
-        "title": "Oil Rises Amid Ongoing Middle East Tensions",
-        "link": "https://finance.yahoo.com/m/595b5beb-a0e2-3233-877a-767749d3cd92/oil-rises-amid-ongoing-middle.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-27",
     "updated_at": "2026-11-27T04:27:15Z",
     "wti": {
@@ -262,6 +208,60 @@
       {
         "title": "Nikkei Rises 1.5%, Led by Chip Stocks",
         "link": "https://finance.yahoo.com/m/20d34d54-2e24-3769-8474-166f3eb20ae1/nikkei-rises-1.5%25%2C-led-by.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "updated_at": "2026-12-01T11:07:26Z",
+    "wti": {
+      "close": 83.49,
+      "prev": 82.4,
+      "chg_pct": 1.32,
+      "chg_abs": 1.09,
+      "drop_streak": 0,
+      "ma20_dev": -2.88,
+      "range_pos": 13.9,
+      "volume_ratio": 0.17,
+      "reasons": [
+        "较前一交易日上涨 1.32%（+1.09 美元）。",
+        "当前价格低于 20 日均线约 2.9%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 89.39,
+      "prev": 95.66,
+      "chg_pct": -6.55,
+      "chg_abs": -6.27,
+      "drop_streak": 1,
+      "ma20_dev": -4.97,
+      "range_pos": 0.1,
+      "volume_ratio": 0.26,
+      "reasons": [
+        "较前一交易日下跌 6.55%（-6.27 美元）。",
+        "当前价格低于 20 日均线约 5.0%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Oil rises as Mideast disruptions counter supply glut concern",
+        "link": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+      },
+      {
+        "title": "Tech Strength Prevails on Asian Stock Markets",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-strength-prevails-asian-stock-103638117.html"
+      },
+      {
+        "title": "Japan’s INPEX Expands Crude Oil Supply Agreement With ADNOC",
+        "link": "https://finance.yahoo.com/energy/articles/japan-inpex-expands-crude-oil-103000552.html"
+      },
+      {
+        "title": "Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations",
+        "link": "https://finance.yahoo.com/energy/articles/brent-wti-crude-rise-1-102123969.html"
       }
     ]
   }
