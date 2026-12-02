@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "updated_at": "2026-11-27T04:27:15Z",
-    "wti": {
-      "close": 85.76,
-      "prev": 83.68,
-      "chg_pct": 2.49,
-      "chg_abs": 2.08,
-      "drop_streak": 0,
-      "ma20_dev": -2.36,
-      "range_pos": 23.3,
-      "volume_ratio": 0.37,
-      "reasons": [
-        "较前一交易日上涨 2.49%（+2.08 美元）。",
-        "当前价格低于 20 日均线约 2.4%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 92.24,
-      "prev": 94.61,
-      "chg_pct": -2.51,
-      "chg_abs": -2.37,
-      "drop_streak": 1,
-      "ma20_dev": -3.69,
-      "range_pos": 10.2,
-      "volume_ratio": 0.55,
-      "reasons": [
-        "较前一交易日下跌 2.51%（-2.37 美元）。",
-        "当前价格低于 20 日均线约 3.7%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Oil set for first weekly gain in November as Gulf attacks threaten supply recovery",
-        "link": "https://finance.yahoo.com/energy/articles/oil-set-first-weekly-gain-024015834.html"
-      },
-      {
-        "title": "Shares find footing after bruising month, dollar set for third monthly gain",
-        "link": "https://finance.yahoo.com/markets/articles/shares-footing-bruising-month-dollar-020059656.html"
-      },
-      {
-        "title": "Oil Mixed as Markets Track Mideast Developments, U.S. Inventories",
-        "link": "https://finance.yahoo.com/m/56fae783-b0c5-3ee1-8a03-9bb9a00bfa03/oil-mixed-as-markets-track.html"
-      },
-      {
-        "title": "Standard Chartered: Oil Needs a New Shock to Fall Further",
-        "link": "https://finance.yahoo.com/energy/articles/standard-chartered-oil-needs-shock-010000737.html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-28",
     "updated_at": "2026-11-28T04:09:17Z",
     "wti": {
@@ -262,6 +208,58 @@
       {
         "title": "Brent and WTI Crude Rise 1.1% as Strait of Hormuz Shipping Incidents Offset Global Oil Surplus Expectations",
         "link": "https://finance.yahoo.com/energy/articles/brent-wti-crude-rise-1-102123969.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "updated_at": "2026-12-02T17:46:16Z",
+    "wti": {
+      "close": 86.57,
+      "prev": 86.41,
+      "chg_pct": 0.19,
+      "chg_abs": 0.16,
+      "drop_streak": 0,
+      "ma20_dev": 1.09,
+      "range_pos": 26.7,
+      "volume_ratio": 0.53,
+      "reasons": [
+        "较前一交易日上涨 0.19%（+0.16 美元）。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 92.17,
+      "prev": 94.79,
+      "chg_pct": -2.76,
+      "chg_abs": -2.62,
+      "drop_streak": 2,
+      "ma20_dev": -1.7,
+      "range_pos": 9.9,
+      "volume_ratio": 0.59,
+      "reasons": [
+        "较前一交易日下跌 2.76%（-2.62 美元）。",
+        "已连续 2 个交易日走低，短期弱势延续。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/transitory-headwinds-way-stronger-earnings-173857379.html"
+      },
+      {
+        "title": "Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-declined-q3-despite-173123612.html"
+      },
+      {
+        "title": "Renaissance Investment Management Sold Copart (CPRT) Amid Rising Competition",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/renaissance-investment-management-sold-copart-172339656.html"
+      },
+      {
+        "title": "Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/does-autodesk-adsk-offer-compelling-171823933.html"
       }
     ]
   }
