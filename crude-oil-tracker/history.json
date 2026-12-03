@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "updated_at": "2026-11-28T04:09:17Z",
-    "wti": {
-      "close": 83.08,
-      "prev": 83.68,
-      "chg_pct": -0.72,
-      "chg_abs": -0.6,
-      "drop_streak": 1,
-      "ma20_dev": -5.27,
-      "range_pos": 12.2,
-      "volume_ratio": 0.93,
-      "reasons": [
-        "较前一交易日下跌 0.72%（-0.60 美元）。",
-        "当前价格低于 20 日均线约 5.3%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "brent": {
-      "close": 90.84,
-      "prev": 94.61,
-      "chg_pct": -3.98,
-      "chg_abs": -3.77,
-      "drop_streak": 1,
-      "ma20_dev": -5.08,
-      "range_pos": 5.2,
-      "volume_ratio": 1.15,
-      "reasons": [
-        "较前一交易日下跌 3.98%（-3.77 美元）。",
-        "当前价格低于 20 日均线约 5.1%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "news": [
-      {
-        "title": "3 Hydrogen Stocks With Earnings Growth Up To 62%",
-        "link": "https://finance.yahoo.com/energy/articles/3-hydrogen-stocks-earnings-growth-031246450.html"
-      },
-      {
-        "title": "NIO And 2 Other Top EV Stocks",
-        "link": "https://finance.yahoo.com/energy/articles/nio-2-other-top-ev-001507883.html"
-      },
-      {
-        "title": "Soybeans Rally on the Short Friday Session",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/soybeans-rally-short-friday-session-211409692.html"
-      },
-      {
-        "title": "Treasury Yields Gain As U.S. Equities Rally",
-        "link": "https://finance.yahoo.com/m/16548d8f-c0e1-3f33-ba6c-11c2e0ddb8e8/treasury-yields-gain-as-u.s..html"
-      }
-    ]
-  },
-  {
     "date": "2026-11-29",
     "updated_at": "2026-11-29T03:11:06Z",
     "wti": {
@@ -260,6 +208,57 @@
       {
         "title": "Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?",
         "link": "https://finance.yahoo.com/markets/stocks/articles/does-autodesk-adsk-offer-compelling-171823933.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "updated_at": "2026-12-03T21:44:08Z",
+    "wti": {
+      "close": 84.33,
+      "prev": 86.99,
+      "chg_pct": -3.06,
+      "chg_abs": -2.66,
+      "drop_streak": 1,
+      "ma20_dev": -1.33,
+      "range_pos": 17.4,
+      "volume_ratio": 0.62,
+      "reasons": [
+        "较前一交易日下跌 3.06%（-2.66 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "brent": {
+      "close": 90.09,
+      "prev": 95.33,
+      "chg_pct": -5.5,
+      "chg_abs": -5.24,
+      "drop_streak": 1,
+      "ma20_dev": -3.85,
+      "range_pos": 2.5,
+      "volume_ratio": 0.6,
+      "reasons": [
+        "较前一交易日下跌 5.50%（-5.24 美元）。",
+        "当前价格低于 20 日均线约 3.8%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "news": [
+      {
+        "title": "TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html"
+      },
+      {
+        "title": "Suncor Energy Forecasts Record Production Levels For 2027, CA$12 Billion in Share Buybacks",
+        "link": "https://finance.yahoo.com/energy/articles/suncor-energy-forecasts-record-production-212237296.html"
+      },
+      {
+        "title": "How major US stock indexes fared Thursday 12/3/2026",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+      },
+      {
+        "title": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-211434758.html"
       }
     ]
   }
