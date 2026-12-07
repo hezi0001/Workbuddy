@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "updated_at": "2026-12-02T17:46:16Z",
-    "wti": {
-      "close": 86.57,
-      "prev": 86.41,
-      "chg_pct": 0.19,
-      "chg_abs": 0.16,
-      "drop_streak": 0,
-      "ma20_dev": 1.09,
-      "range_pos": 26.7,
-      "volume_ratio": 0.53,
-      "reasons": [
-        "较前一交易日上涨 0.19%（+0.16 美元）。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 92.17,
-      "prev": 94.79,
-      "chg_pct": -2.76,
-      "chg_abs": -2.62,
-      "drop_streak": 2,
-      "ma20_dev": -1.7,
-      "range_pos": 9.9,
-      "volume_ratio": 0.59,
-      "reasons": [
-        "较前一交易日下跌 2.76%（-2.62 美元）。",
-        "已连续 2 个交易日走低，短期弱势延续。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/transitory-headwinds-way-stronger-earnings-173857379.html"
-      },
-      {
-        "title": "Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-declined-q3-despite-173123612.html"
-      },
-      {
-        "title": "Renaissance Investment Management Sold Copart (CPRT) Amid Rising Competition",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/renaissance-investment-management-sold-copart-172339656.html"
-      },
-      {
-        "title": "Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/does-autodesk-adsk-offer-compelling-171823933.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "updated_at": "2026-12-03T21:44:08Z",
     "wti": {
@@ -264,6 +212,58 @@
       {
         "title": "Southwest Airlines (LUV) Could Be 6% Below Fair Value Following Lower Oil Prices",
         "link": "https://finance.yahoo.com/markets/stocks/articles/southwest-airlines-luv-could-6-121324974.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "updated_at": "2026-12-07T03:44:53Z",
+    "wti": {
+      "close": 84.32,
+      "prev": 83.15,
+      "chg_pct": 1.41,
+      "chg_abs": 1.17,
+      "drop_streak": 0,
+      "ma20_dev": -0.54,
+      "range_pos": 17.3,
+      "volume_ratio": 0.05,
+      "reasons": [
+        "较前一交易日上涨 1.41%（+1.17 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 92.95,
+      "prev": 91.63,
+      "chg_pct": 1.44,
+      "chg_abs": 1.32,
+      "drop_streak": 0,
+      "ma20_dev": -0.3,
+      "range_pos": 12.7,
+      "volume_ratio": 0.04,
+      "reasons": [
+        "较前一交易日上涨 1.44%（+1.32 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+        "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html"
+      },
+      {
+        "title": "Oil prices steady after two-day decline as Gulf tensions persist",
+        "link": "https://finance.yahoo.com/energy/articles/oil-prices-steady-two-day-010509427.html"
+      },
+      {
+        "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
+        "link": "https://finance.yahoo.com/m/a8c68378-e023-31bd-92ea-c9ad61ece9a9/nikkei-rises-1.0%25%3B-chip.html"
+      },
+      {
+        "title": "Baytex: 3 Key Takeaways for Long-Term Investors",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/baytex-3-key-takeaways-long-194539705.html"
       }
     ]
   }
