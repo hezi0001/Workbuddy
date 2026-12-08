@@ -1,56 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T21:44:08Z",
-    "wti": {
-      "close": 84.33,
-      "prev": 86.99,
-      "chg_pct": -3.06,
-      "chg_abs": -2.66,
-      "drop_streak": 1,
-      "ma20_dev": -1.33,
-      "range_pos": 17.4,
-      "volume_ratio": 0.62,
-      "reasons": [
-        "较前一交易日下跌 3.06%（-2.66 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "brent": {
-      "close": 90.09,
-      "prev": 95.33,
-      "chg_pct": -5.5,
-      "chg_abs": -5.24,
-      "drop_streak": 1,
-      "ma20_dev": -3.85,
-      "range_pos": 2.5,
-      "volume_ratio": 0.6,
-      "reasons": [
-        "较前一交易日下跌 5.50%（-5.24 美元）。",
-        "当前价格低于 20 日均线约 3.8%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "news": [
-      {
-        "title": "TSX Closer: Index Extends Gains As Utilities And Base Metals Move Higher",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-extends-gains-212509217.html"
-      },
-      {
-        "title": "Suncor Energy Forecasts Record Production Levels For 2027, CA$12 Billion in Share Buybacks",
-        "link": "https://finance.yahoo.com/energy/articles/suncor-energy-forecasts-record-production-212237296.html"
-      },
-      {
-        "title": "How major US stock indexes fared Thursday 12/3/2026",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
-      },
-      {
-        "title": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-211434758.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-04",
     "updated_at": "2026-12-04T11:12:23Z",
     "wti": {
@@ -264,6 +213,61 @@
       {
         "title": "Baytex: 3 Key Takeaways for Long-Term Investors",
         "link": "https://finance.yahoo.com/markets/stocks/articles/baytex-3-key-takeaways-long-194539705.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "updated_at": "2026-12-08T07:50:29Z",
+    "wti": {
+      "close": 81.56,
+      "prev": 81.59,
+      "chg_pct": -0.04,
+      "chg_abs": -0.03,
+      "drop_streak": 4,
+      "ma20_dev": -3.34,
+      "range_pos": 5.8,
+      "volume_ratio": 0.07,
+      "reasons": [
+        "较前一交易日下跌 0.04%（-0.03 美元）。",
+        "已连续 4 个交易日走低，短期弱势延续。",
+        "当前价格低于 20 日均线约 3.3%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 89.91,
+      "prev": 89.89,
+      "chg_pct": 0.02,
+      "chg_abs": 0.02,
+      "drop_streak": 0,
+      "ma20_dev": -3.27,
+      "range_pos": 1.9,
+      "volume_ratio": 0.06,
+      "reasons": [
+        "较前一交易日上涨 0.02%（+0.02 美元）。",
+        "当前价格低于 20 日均线约 3.3%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Taiwan urged to deepen energy ties with Australia, New Zealand",
+        "link": "https://finance.yahoo.com/energy/articles/taiwan-urged-deepen-energy-ties-073618128.html"
+      },
+      {
+        "title": "Vietnam oil and gas profits seen falling after strong 2026",
+        "link": "https://finance.yahoo.com/energy/articles/vietnam-oil-gas-profits-seen-070611243.html"
+      },
+      {
+        "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+        "link": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+      },
+      {
+        "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+        "link": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html"
       }
     ]
   }
