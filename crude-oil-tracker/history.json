@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "updated_at": "2026-12-04T11:12:23Z",
-    "wti": {
-      "close": 82.62,
-      "prev": 84.36,
-      "chg_pct": -2.06,
-      "chg_abs": -1.74,
-      "drop_streak": 2,
-      "ma20_dev": -2.89,
-      "range_pos": 10.2,
-      "volume_ratio": 0.18,
-      "reasons": [
-        "较前一交易日下跌 2.06%（-1.74 美元）。",
-        "已连续 2 个交易日走低，短期弱势延续。",
-        "当前价格低于 20 日均线约 2.9%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 90.85,
-      "prev": 92.94,
-      "chg_pct": -2.25,
-      "chg_abs": -2.09,
-      "drop_streak": 2,
-      "ma20_dev": -2.8,
-      "range_pos": 5.2,
-      "volume_ratio": 0.16,
-      "reasons": [
-        "较前一交易日下跌 2.25%（-2.09 美元）。",
-        "已连续 2 个交易日走低，短期弱势延续。",
-        "当前价格低于 20 日均线约 2.8%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Saturn Oil & Gas Inc. Announces Accretive Viking Light Oil Asset Acquisition and 2027 Guidance",
-        "link": "https://finance.yahoo.com/energy/articles/saturn-oil-gas-inc-announces-110000557.html"
-      },
-      {
-        "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html"
-      },
-      {
-        "title": "OpenAI Revenue Jitters Undercut Asian Stock Markets",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/openai-revenue-jitters-undercut-asian-104137487.html"
-      },
-      {
-        "title": "US oil majors move 2027 budgets abroad and back into frontier exploration",
-        "link": "https://finance.yahoo.com/energy/articles/us-oil-majors-move-2027-102124265.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-05",
     "updated_at": "2026-12-05T03:46:12Z",
     "wti": {
@@ -268,6 +212,60 @@
       {
         "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
         "link": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "updated_at": "2026-12-09T07:01:55Z",
+    "wti": {
+      "close": 81.98,
+      "prev": 82.29,
+      "chg_pct": -0.38,
+      "chg_abs": -0.31,
+      "drop_streak": 1,
+      "ma20_dev": -2.65,
+      "range_pos": 7.6,
+      "volume_ratio": 0.05,
+      "reasons": [
+        "较前一交易日下跌 0.38%（-0.31 美元）。",
+        "当前价格低于 20 日均线约 2.6%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 88.07,
+      "prev": 90.75,
+      "chg_pct": -2.95,
+      "chg_abs": -2.68,
+      "drop_streak": 1,
+      "ma20_dev": -5.12,
+      "range_pos": 0.0,
+      "volume_ratio": 0.05,
+      "reasons": [
+        "较前一交易日下跌 2.95%（-2.68 美元）。",
+        "当前价格低于 20 日均线约 5.1%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html"
+      },
+      {
+        "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+        "link": "https://finance.yahoo.com/energy/articles/brent-climbs-back-above-90-060000514.html"
+      },
+      {
+        "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
+        "link": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html"
+      },
+      {
+        "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+        "link": "https://finance.yahoo.com/m/6697e110-ce21-356d-8be2-ecc67dd5ea93/morgan-stanley-trims-oil.html"
       }
     ]
   }
