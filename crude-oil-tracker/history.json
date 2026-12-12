@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "updated_at": "2026-12-07T03:44:53Z",
-    "wti": {
-      "close": 84.32,
-      "prev": 83.15,
-      "chg_pct": 1.41,
-      "chg_abs": 1.17,
-      "drop_streak": 0,
-      "ma20_dev": -0.54,
-      "range_pos": 17.3,
-      "volume_ratio": 0.05,
-      "reasons": [
-        "较前一交易日上涨 1.41%（+1.17 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 92.95,
-      "prev": 91.63,
-      "chg_pct": 1.44,
-      "chg_abs": 1.32,
-      "drop_streak": 0,
-      "ma20_dev": -0.3,
-      "range_pos": 12.7,
-      "volume_ratio": 0.04,
-      "reasons": [
-        "较前一交易日上涨 1.44%（+1.32 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
-        "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html"
-      },
-      {
-        "title": "Oil prices steady after two-day decline as Gulf tensions persist",
-        "link": "https://finance.yahoo.com/energy/articles/oil-prices-steady-two-day-010509427.html"
-      },
-      {
-        "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
-        "link": "https://finance.yahoo.com/m/a8c68378-e023-31bd-92ea-c9ad61ece9a9/nikkei-rises-1.0%25%3B-chip.html"
-      },
-      {
-        "title": "Baytex: 3 Key Takeaways for Long-Term Investors",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/baytex-3-key-takeaways-long-194539705.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-08",
     "updated_at": "2026-12-08T07:50:29Z",
     "wti": {
@@ -265,6 +213,59 @@
       {
         "title": "Should You Buy Chevron Stock At About $210?",
         "link": "https://finance.yahoo.com/markets/stocks/articles/buy-chevron-stock-210-111313856.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "updated_at": "2026-12-12T11:56:37Z",
+    "wti": {
+      "close": 77.2,
+      "prev": 81.91,
+      "chg_pct": -5.75,
+      "chg_abs": -4.71,
+      "drop_streak": 3,
+      "ma20_dev": -7.44,
+      "range_pos": 0.0,
+      "volume_ratio": 0.82,
+      "reasons": [
+        "较前一交易日下跌 5.75%（-4.71 美元）。",
+        "已连续 3 个交易日走低，短期弱势延续。",
+        "当前价格低于 20 日均线约 7.4%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "brent": {
+      "close": 84.77,
+      "prev": 90.18,
+      "chg_pct": -6.0,
+      "chg_abs": -5.41,
+      "drop_streak": 1,
+      "ma20_dev": -8.08,
+      "range_pos": 0.0,
+      "volume_ratio": 0.79,
+      "reasons": [
+        "较前一交易日下跌 6.00%（-5.41 美元）。",
+        "当前价格低于 20 日均线约 8.1%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Mullen Group Heads 3 Top Canadian Undervalued Stocks",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/mullen-group-heads-3-top-081106174.html"
+      },
+      {
+        "title": "Legrand And 2 EV Stocks To Watch",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/legrand-2-ev-stocks-watch-041950489.html"
+      },
+      {
+        "title": "“Today’s Price Has Very Little to Do With Our Capital Plans”, Says Chevron’s CEO. Oil Just Hit Its Lowest Since August",
+        "link": "https://finance.yahoo.com/energy/articles/today-price-very-little-capital-033333680.html"
+      },
+      {
+        "title": "American Airlines (AAL) Shares Get a Major Lift. Here’s Why",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-shares-major-022751302.html"
       }
     ]
   }
