@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "updated_at": "2026-12-08T07:50:29Z",
-    "wti": {
-      "close": 81.56,
-      "prev": 81.59,
-      "chg_pct": -0.04,
-      "chg_abs": -0.03,
-      "drop_streak": 4,
-      "ma20_dev": -3.34,
-      "range_pos": 5.8,
-      "volume_ratio": 0.07,
-      "reasons": [
-        "较前一交易日下跌 0.04%（-0.03 美元）。",
-        "已连续 4 个交易日走低，短期弱势延续。",
-        "当前价格低于 20 日均线约 3.3%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 89.91,
-      "prev": 89.89,
-      "chg_pct": 0.02,
-      "chg_abs": 0.02,
-      "drop_streak": 0,
-      "ma20_dev": -3.27,
-      "range_pos": 1.9,
-      "volume_ratio": 0.06,
-      "reasons": [
-        "较前一交易日上涨 0.02%（+0.02 美元）。",
-        "当前价格低于 20 日均线约 3.3%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Taiwan urged to deepen energy ties with Australia, New Zealand",
-        "link": "https://finance.yahoo.com/energy/articles/taiwan-urged-deepen-energy-ties-073618128.html"
-      },
-      {
-        "title": "Vietnam oil and gas profits seen falling after strong 2026",
-        "link": "https://finance.yahoo.com/energy/articles/vietnam-oil-gas-profits-seen-070611243.html"
-      },
-      {
-        "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-        "link": "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
-      },
-      {
-        "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
-        "link": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-09",
     "updated_at": "2026-12-09T07:01:55Z",
     "wti": {
@@ -266,6 +211,59 @@
       {
         "title": "American Airlines (AAL) Shares Get a Major Lift. Here’s Why",
         "link": "https://finance.yahoo.com/markets/stocks/articles/american-airlines-aal-shares-major-022751302.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "updated_at": "2026-12-13T09:44:40Z",
+    "wti": {
+      "close": 77.2,
+      "prev": 81.91,
+      "chg_pct": -5.75,
+      "chg_abs": -4.71,
+      "drop_streak": 3,
+      "ma20_dev": -7.44,
+      "range_pos": 0.0,
+      "volume_ratio": 1.08,
+      "reasons": [
+        "较前一交易日下跌 5.75%（-4.71 美元）。",
+        "已连续 3 个交易日走低，短期弱势延续。",
+        "当前价格低于 20 日均线约 7.4%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "brent": {
+      "close": 83.04,
+      "prev": 90.18,
+      "chg_pct": -7.92,
+      "chg_abs": -7.14,
+      "drop_streak": 1,
+      "ma20_dev": -9.87,
+      "range_pos": 0.0,
+      "volume_ratio": 1.12,
+      "reasons": [
+        "较前一交易日下跌 7.92%（-7.14 美元）。",
+        "当前价格低于 20 日均线约 9.9%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/mike-mcglone-sounds-alarm-bitcoin-074129157.html"
+      },
+      {
+        "title": "Helmerich & Payne (HP) Slides On Oil Price And Saudi Disruption As Fair Value Stays In View",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/helmerich-payne-hp-slides-oil-221042854.html"
+      },
+      {
+        "title": "Better Dividend Stock for Retirees: PepsiCo vs. Chevron",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-pepsico-200616081.html"
+      },
+      {
+        "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
+        "link": "https://finance.yahoo.com/energy/articles/warren-buffett-first-bought-chevron-194913318.html"
       }
     ]
   }
