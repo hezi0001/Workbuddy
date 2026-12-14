@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "updated_at": "2026-12-09T07:01:55Z",
-    "wti": {
-      "close": 81.98,
-      "prev": 82.29,
-      "chg_pct": -0.38,
-      "chg_abs": -0.31,
-      "drop_streak": 1,
-      "ma20_dev": -2.65,
-      "range_pos": 7.6,
-      "volume_ratio": 0.05,
-      "reasons": [
-        "较前一交易日下跌 0.38%（-0.31 美元）。",
-        "当前价格低于 20 日均线约 2.6%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 88.07,
-      "prev": 90.75,
-      "chg_pct": -2.95,
-      "chg_abs": -2.68,
-      "drop_streak": 1,
-      "ma20_dev": -5.12,
-      "range_pos": 0.0,
-      "volume_ratio": 0.05,
-      "reasons": [
-        "较前一交易日下跌 2.95%（-2.68 美元）。",
-        "当前价格低于 20 日均线约 5.1%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Is Louisiana Pacific (LPX) Fully Valued On Its Leadership Change?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/louisiana-pacific-lpx-fully-valued-061916987.html"
-      },
-      {
-        "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
-        "link": "https://finance.yahoo.com/energy/articles/brent-climbs-back-above-90-060000514.html"
-      },
-      {
-        "title": "SLB Wins Contracts for Chevron’s Venezuela Oil Drilling Expansion",
-        "link": "https://finance.yahoo.com/energy/articles/slb-wins-contracts-chevron-venezuela-050000710.html"
-      },
-      {
-        "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
-        "link": "https://finance.yahoo.com/m/6697e110-ce21-356d-8be2-ecc67dd5ea93/morgan-stanley-trims-oil.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-10",
     "updated_at": "2026-12-10T10:42:12Z",
     "wti": {
@@ -264,6 +210,61 @@
       {
         "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
         "link": "https://finance.yahoo.com/energy/articles/warren-buffett-first-bought-chevron-194913318.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "updated_at": "2026-12-14T10:08:52Z",
+    "wti": {
+      "close": 78.3,
+      "prev": 77.2,
+      "chg_pct": 1.42,
+      "chg_abs": 1.1,
+      "drop_streak": 0,
+      "ma20_dev": -5.54,
+      "range_pos": 4.1,
+      "volume_ratio": 0.12,
+      "reasons": [
+        "较前一交易日上涨 1.42%（+1.10 美元）。",
+        "当前价格低于 20 日均线约 5.5%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 84.25,
+      "prev": 84.77,
+      "chg_pct": -0.61,
+      "chg_abs": -0.52,
+      "drop_streak": 2,
+      "ma20_dev": -8.06,
+      "range_pos": 0.0,
+      "volume_ratio": 0.11,
+      "reasons": [
+        "较前一交易日下跌 0.61%（-0.52 美元）。",
+        "已连续 2 个交易日走低，短期弱势延续。",
+        "当前价格低于 20 日均线约 8.1%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+        "link": "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
+      },
+      {
+        "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+        "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+      },
+      {
+        "title": "Cmb.Tech: 3 Key Takeaways for Long-Term Investors",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/cmb-tech-3-key-takeaways-090649120.html"
+      },
+      {
+        "title": "Could Brent oil find an $80 floor despite the selloff?",
+        "link": "https://finance.yahoo.com/energy/articles/could-brent-oil-80-floor-085801516.html"
       }
     ]
   }
