@@ -1,58 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "updated_at": "2026-12-10T10:42:12Z",
-    "wti": {
-      "close": 82.5,
-      "prev": 82.01,
-      "chg_pct": 0.6,
-      "chg_abs": 0.49,
-      "drop_streak": 0,
-      "ma20_dev": -1.8,
-      "range_pos": 9.7,
-      "volume_ratio": 0.12,
-      "reasons": [
-        "较前一交易日上涨 0.60%（+0.49 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 90.34,
-      "prev": 89.7,
-      "chg_pct": 0.71,
-      "chg_abs": 0.64,
-      "drop_streak": 0,
-      "ma20_dev": -2.63,
-      "range_pos": 3.4,
-      "volume_ratio": 0.18,
-      "reasons": [
-        "较前一交易日上涨 0.71%（+0.64 美元）。",
-        "当前价格低于 20 日均线约 2.6%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Valeura Energy Releases 2027 Production, Spending Guidance",
-        "link": "https://finance.yahoo.com/energy/articles/valeura-energy-releases-2027-production-103817063.html"
-      },
-      {
-        "title": "Oil Prices Edge Lower as Rising US Inventories and Global Supply Surplus Expectations Weigh on Markets",
-        "link": "https://finance.yahoo.com/energy/articles/oil-prices-edge-lower-rising-095957986.html"
-      },
-      {
-        "title": "Why Income Investors Are Flocking to MPLX While Tech Stocks Wobble",
-        "link": "https://finance.yahoo.com/news/why-income-investors-flocking-mplx-094855823.html"
-      },
-      {
-        "title": "Oil edges down on excess supply expectations ",
-        "link": "https://finance.yahoo.com/energy/articles/oil-drifts-down-supply-outlook-023524086.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-11",
     "updated_at": "2026-12-11T11:44:25Z",
     "wti": {
@@ -265,6 +212,60 @@
       {
         "title": "Could Brent oil find an $80 floor despite the selloff?",
         "link": "https://finance.yahoo.com/energy/articles/could-brent-oil-80-floor-085801516.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T16:10:51Z",
+    "wti": {
+      "close": 76.25,
+      "prev": 77.52,
+      "chg_pct": -1.64,
+      "chg_abs": -1.27,
+      "drop_streak": 1,
+      "ma20_dev": -7.44,
+      "range_pos": 0.0,
+      "volume_ratio": 0.37,
+      "reasons": [
+        "较前一交易日下跌 1.64%（-1.27 美元）。",
+        "当前价格低于 20 日均线约 7.4%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 82.03,
+      "prev": 84.78,
+      "chg_pct": -3.24,
+      "chg_abs": -2.75,
+      "drop_streak": 1,
+      "ma20_dev": -10.0,
+      "range_pos": 0.0,
+      "volume_ratio": 0.39,
+      "reasons": [
+        "较前一交易日下跌 3.24%（-2.75 美元）。",
+        "当前价格低于 20 日均线约 10.0%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "HF Sinclair Punches Above Its Weight on Refining Earnings Per Barrel, RBC Says",
+        "link": "https://finance.yahoo.com/energy/articles/hf-sinclair-punches-above-weight-155832019.html"
+      },
+      {
+        "title": "S&P/TSX Composite Index Slightly Lower in Choppy Mid-Morning Trade",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-slightly-154941832.html"
+      },
+      {
+        "title": "Strong Signatera™ Demand Positioned Natera (NTRA) for Multi-Year Growth",
+        "link": "https://finance.yahoo.com/healthcare/articles/strong-signatera-demand-positioned-natera-154916061.html"
+      },
+      {
+        "title": "Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
+        "link": "https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html"
       }
     ]
   }
