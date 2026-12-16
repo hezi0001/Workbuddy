@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "updated_at": "2026-12-11T11:44:25Z",
-    "wti": {
-      "close": 77.45,
-      "prev": 81.91,
-      "chg_pct": -5.45,
-      "chg_abs": -4.46,
-      "drop_streak": 3,
-      "ma20_dev": -7.15,
-      "range_pos": 0.0,
-      "volume_ratio": 0.3,
-      "reasons": [
-        "较前一交易日下跌 5.45%（-4.46 美元）。",
-        "已连续 3 个交易日走低，短期弱势延续。",
-        "当前价格低于 20 日均线约 7.1%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 83.65,
-      "prev": 90.18,
-      "chg_pct": -7.24,
-      "chg_abs": -6.53,
-      "drop_streak": 1,
-      "ma20_dev": -9.24,
-      "range_pos": 0.0,
-      "volume_ratio": 0.39,
-      "reasons": [
-        "较前一交易日下跌 7.24%（-6.53 美元）。",
-        "当前价格低于 20 日均线约 9.2%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
-        "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-rise%2C-oil.html"
-      },
-      {
-        "title": "Treasury Yields Extend Gains as Equities, Oil and Gold Decline, Commerzbank Says",
-        "link": "https://finance.yahoo.com/economy/policy/articles/treasury-yields-extend-gains-equities-112425540.html"
-      },
-      {
-        "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why.",
-        "link": "https://finance.yahoo.com/m/fd07bf03-0de9-3b26-a301-6133693e9062/oil-prices-sink%2C-sending.html"
-      },
-      {
-        "title": "Should You Buy Chevron Stock At About $210?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/buy-chevron-stock-210-111313856.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-12",
     "updated_at": "2026-12-12T11:56:37Z",
     "wti": {
@@ -266,6 +211,61 @@
       {
         "title": "Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
         "link": "https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "updated_at": "2026-12-16T09:56:28Z",
+    "wti": {
+      "close": 76.33,
+      "prev": 76.08,
+      "chg_pct": 0.33,
+      "chg_abs": 0.25,
+      "drop_streak": 0,
+      "ma20_dev": -6.78,
+      "range_pos": 0.9,
+      "volume_ratio": 0.08,
+      "reasons": [
+        "较前一交易日上涨 0.33%（+0.25 美元）。",
+        "当前价格低于 20 日均线约 6.8%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 82.17,
+      "prev": 83.17,
+      "chg_pct": -1.2,
+      "chg_abs": -1.0,
+      "drop_streak": 2,
+      "ma20_dev": -9.36,
+      "range_pos": 0.0,
+      "volume_ratio": 0.1,
+      "reasons": [
+        "较前一交易日下跌 1.20%（-1.00 美元）。",
+        "已连续 2 个交易日走低，短期弱势延续。",
+        "当前价格低于 20 日均线约 9.4%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-says-wall-street-090702845.html"
+      },
+      {
+        "title": "Japan's MOL expects war-inflated crude tanker rates to last into 2027",
+        "link": "https://finance.yahoo.com/energy/articles/japans-mol-expects-war-inflated-090644354.html"
+      },
+      {
+        "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+        "link": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html"
+      },
+      {
+        "title": "French 10-Year OAT Yield Edges Lower, Euro Little Moved After PMI Data",
+        "link": "https://finance.yahoo.com/m/312df147-8af7-3ebf-ac2a-123b2f076e42/french-10-year-oat-yield.html"
       }
     ]
   }
