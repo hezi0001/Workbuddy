@@ -1,58 +1,5 @@
 [
   {
-    "date": "2026-12-13",
-    "updated_at": "2026-12-13T09:44:40Z",
-    "wti": {
-      "close": 77.2,
-      "prev": 81.91,
-      "chg_pct": -5.75,
-      "chg_abs": -4.71,
-      "drop_streak": 3,
-      "ma20_dev": -7.44,
-      "range_pos": 0.0,
-      "volume_ratio": 1.08,
-      "reasons": [
-        "较前一交易日下跌 5.75%（-4.71 美元）。",
-        "已连续 3 个交易日走低，短期弱势延续。",
-        "当前价格低于 20 日均线约 7.4%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "brent": {
-      "close": 83.04,
-      "prev": 90.18,
-      "chg_pct": -7.92,
-      "chg_abs": -7.14,
-      "drop_streak": 1,
-      "ma20_dev": -9.87,
-      "range_pos": 0.0,
-      "volume_ratio": 1.12,
-      "reasons": [
-        "较前一交易日下跌 7.92%（-7.14 美元）。",
-        "当前价格低于 20 日均线约 9.9%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels?",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/mike-mcglone-sounds-alarm-bitcoin-074129157.html"
-      },
-      {
-        "title": "Helmerich & Payne (HP) Slides On Oil Price And Saudi Disruption As Fair Value Stays In View",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/helmerich-payne-hp-slides-oil-221042854.html"
-      },
-      {
-        "title": "Better Dividend Stock for Retirees: PepsiCo vs. Chevron",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-retirees-pepsico-200616081.html"
-      },
-      {
-        "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
-        "link": "https://finance.yahoo.com/energy/articles/warren-buffett-first-bought-chevron-194913318.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-14",
     "updated_at": "2026-12-14T10:08:52Z",
     "wti": {
@@ -267,6 +214,59 @@
       {
         "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
         "link": "https://finance.yahoo.com/economy/articles/doubling-oil-exports-could-add-010000749.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "updated_at": "2026-12-18T01:40:31Z",
+    "wti": {
+      "close": 80.43,
+      "prev": 78.34,
+      "chg_pct": 2.67,
+      "chg_abs": 2.09,
+      "drop_streak": 0,
+      "ma20_dev": -1.73,
+      "range_pos": 15.5,
+      "volume_ratio": 0.02,
+      "reasons": [
+        "较前一交易日上涨 2.67%（+2.09 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 87.26,
+      "prev": 86.18,
+      "chg_pct": 1.25,
+      "chg_abs": 1.08,
+      "drop_streak": 0,
+      "ma20_dev": -3.71,
+      "range_pos": 11.9,
+      "volume_ratio": 0.02,
+      "reasons": [
+        "较前一交易日上涨 1.25%（+1.08 美元）。",
+        "当前价格低于 20 日均线约 3.7%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Basic Materials Roundup: Market Talk",
+        "link": "https://finance.yahoo.com/m/b596015d-4524-3034-9657-a38dcf9d62e5/basic-materials-roundup%3A.html"
+      },
+      {
+        "title": "South Bow to Acquire PetroChina's 50% Stake in Grand Rapids Pipeline System For $640 Million",
+        "link": "https://finance.yahoo.com/energy/articles/south-bow-acquire-petrochina-apos-222506602.html"
+      },
+      {
+        "title": "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+        "link": "https://finance.yahoo.com/energy/articles/petrobras-stock-2-latin-american-221324405.html"
+      },
+      {
+        "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html"
       }
     ]
   }
