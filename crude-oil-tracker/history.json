@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "updated_at": "2026-12-15T16:10:51Z",
-    "wti": {
-      "close": 76.25,
-      "prev": 77.52,
-      "chg_pct": -1.64,
-      "chg_abs": -1.27,
-      "drop_streak": 1,
-      "ma20_dev": -7.44,
-      "range_pos": 0.0,
-      "volume_ratio": 0.37,
-      "reasons": [
-        "较前一交易日下跌 1.64%（-1.27 美元）。",
-        "当前价格低于 20 日均线约 7.4%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 82.03,
-      "prev": 84.78,
-      "chg_pct": -3.24,
-      "chg_abs": -2.75,
-      "drop_streak": 1,
-      "ma20_dev": -10.0,
-      "range_pos": 0.0,
-      "volume_ratio": 0.39,
-      "reasons": [
-        "较前一交易日下跌 3.24%（-2.75 美元）。",
-        "当前价格低于 20 日均线约 10.0%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "HF Sinclair Punches Above Its Weight on Refining Earnings Per Barrel, RBC Says",
-        "link": "https://finance.yahoo.com/energy/articles/hf-sinclair-punches-above-weight-155832019.html"
-      },
-      {
-        "title": "S&P/TSX Composite Index Slightly Lower in Choppy Mid-Morning Trade",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-slightly-154941832.html"
-      },
-      {
-        "title": "Strong Signatera™ Demand Positioned Natera (NTRA) for Multi-Year Growth",
-        "link": "https://finance.yahoo.com/healthcare/articles/strong-signatera-demand-positioned-natera-154916061.html"
-      },
-      {
-        "title": "Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000",
-        "link": "https://finance.yahoo.com/markets/article/copy-bitcoin-hovers-above-46000-as-odds-of-more-rate-hikes-weigh-on-the-crypto-market-154556948.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-16",
     "updated_at": "2026-12-16T09:56:28Z",
     "wti": {
@@ -263,6 +209,57 @@
       {
         "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
         "link": "https://finance.yahoo.com/energy/articles/goldman-sachs-warns-2027-oil-001700793.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "updated_at": "2026-12-20T01:20:35Z",
+    "wti": {
+      "close": 81.25,
+      "prev": 81.51,
+      "chg_pct": -0.32,
+      "chg_abs": -0.26,
+      "drop_streak": 1,
+      "ma20_dev": -0.67,
+      "range_pos": 18.4,
+      "volume_ratio": 0.31,
+      "reasons": [
+        "较前一交易日下跌 0.32%（-0.26 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 90.02,
+      "prev": 89.66,
+      "chg_pct": 0.4,
+      "chg_abs": 0.36,
+      "drop_streak": 0,
+      "ma20_dev": -0.69,
+      "range_pos": 19.9,
+      "volume_ratio": 0.77,
+      "reasons": [
+        "较前一交易日上涨 0.40%（+0.36 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "news": [
+      {
+        "title": "‘We’re Buying This AI Dip’: Tom Lee Explains Why He’s Not Waiting for a ‘Needlessly’ Hawkish Fed Despite an Ongoing ‘Buyer Strike’",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/buying-ai-dip-tom-lee-223004858.html"
+      },
+      {
+        "title": "“Jet Fuel Spike Is Masking Some of the Profitability”: Delta Is Down 15% From Its July High. Time to Buy?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/jet-fuel-spike-masking-profitability-220701050.html"
+      },
+      {
+        "title": "Berkshire Hathaway Collects $600 Million a Year in Chevron Dividends. Retirees Can Build the Same Paycheck With $300,000",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-collects-600-million-180725311.html"
+      },
+      {
+        "title": "Why BCA says we are seeing the end of the real asset bull market",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/why-bca-says-seeing-end-175120335.html"
       }
     ]
   }
