@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "updated_at": "2026-12-17T02:43:24Z",
-    "wti": {
-      "close": 79.46,
-      "prev": 78.34,
-      "chg_pct": 1.43,
-      "chg_abs": 1.12,
-      "drop_streak": 0,
-      "ma20_dev": -2.85,
-      "range_pos": 12.1,
-      "volume_ratio": 0.01,
-      "reasons": [
-        "较前一交易日上涨 1.43%（+1.12 美元）。",
-        "当前价格低于 20 日均线约 2.9%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 85.77,
-      "prev": 86.18,
-      "chg_pct": -0.48,
-      "chg_abs": -0.41,
-      "drop_streak": 1,
-      "ma20_dev": -5.27,
-      "range_pos": 7.5,
-      "volume_ratio": 0.05,
-      "reasons": [
-        "较前一交易日下跌 0.48%（-0.41 美元）。",
-        "当前价格低于 20 日均线约 5.3%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
-        "link": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
-      },
-      {
-        "title": "Did Analyst Coverage Just Shift HF Sinclair (DINO) Investment Narrative?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/did-analyst-coverage-just-shift-011945475.html"
-      },
-      {
-        "title": "Murphy Oil (MUR) Stock Sees Modest Fair Value Cut As Analysts Split On 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/murphy-oil-mur-stock-sees-011239754.html"
-      },
-      {
-        "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
-        "link": "https://finance.yahoo.com/economy/articles/doubling-oil-exports-could-add-010000749.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-18",
     "updated_at": "2026-12-18T01:40:31Z",
     "wti": {
@@ -259,6 +205,59 @@
       {
         "title": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
         "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-defensive-stocks-investors-200556794.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "updated_at": "2026-12-22T03:27:54Z",
+    "wti": {
+      "close": 81.48,
+      "prev": 81.94,
+      "chg_pct": -0.56,
+      "chg_abs": -0.46,
+      "drop_streak": 1,
+      "ma20_dev": -0.34,
+      "range_pos": 19.3,
+      "volume_ratio": 0.02,
+      "reasons": [
+        "较前一交易日下跌 0.56%（-0.46 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 88.39,
+      "prev": 90.61,
+      "chg_pct": -2.45,
+      "chg_abs": -2.22,
+      "drop_streak": 1,
+      "ma20_dev": -2.33,
+      "range_pos": 15.1,
+      "volume_ratio": 0.03,
+      "reasons": [
+        "较前一交易日下跌 2.45%（-2.22 美元）。",
+        "当前价格低于 20 日均线约 2.3%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html"
+      },
+      {
+        "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
+        "link": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html"
+      },
+      {
+        "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html"
+      },
+      {
+        "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
+        "link": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html"
       }
     ]
   }
