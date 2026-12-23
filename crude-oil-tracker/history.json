@@ -1,58 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "updated_at": "2026-12-18T01:40:31Z",
-    "wti": {
-      "close": 80.43,
-      "prev": 78.34,
-      "chg_pct": 2.67,
-      "chg_abs": 2.09,
-      "drop_streak": 0,
-      "ma20_dev": -1.73,
-      "range_pos": 15.5,
-      "volume_ratio": 0.02,
-      "reasons": [
-        "较前一交易日上涨 2.67%（+2.09 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 87.26,
-      "prev": 86.18,
-      "chg_pct": 1.25,
-      "chg_abs": 1.08,
-      "drop_streak": 0,
-      "ma20_dev": -3.71,
-      "range_pos": 11.9,
-      "volume_ratio": 0.02,
-      "reasons": [
-        "较前一交易日上涨 1.25%（+1.08 美元）。",
-        "当前价格低于 20 日均线约 3.7%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Basic Materials Roundup: Market Talk",
-        "link": "https://finance.yahoo.com/m/b596015d-4524-3034-9657-a38dcf9d62e5/basic-materials-roundup%3A.html"
-      },
-      {
-        "title": "South Bow to Acquire PetroChina's 50% Stake in Grand Rapids Pipeline System For $640 Million",
-        "link": "https://finance.yahoo.com/energy/articles/south-bow-acquire-petrochina-apos-222506602.html"
-      },
-      {
-        "title": "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
-        "link": "https://finance.yahoo.com/energy/articles/petrobras-stock-2-latin-american-221324405.html"
-      },
-      {
-        "title": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-19",
     "updated_at": "2026-12-19T01:33:51Z",
     "wti": {
@@ -258,6 +205,58 @@
       {
         "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
         "link": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "updated_at": "2026-12-23T02:48:53Z",
+    "wti": {
+      "close": 84.06,
+      "prev": 84.34,
+      "chg_pct": -0.33,
+      "chg_abs": -0.28,
+      "drop_streak": 1,
+      "ma20_dev": 2.51,
+      "range_pos": 28.5,
+      "volume_ratio": 0.03,
+      "reasons": [
+        "较前一交易日下跌 0.33%（-0.28 美元）。",
+        "当前价格高于 20 日均线约 2.5%，短线偏强。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 90.78,
+      "prev": 93.9,
+      "chg_pct": -3.32,
+      "chg_abs": -3.12,
+      "drop_streak": 1,
+      "ma20_dev": 0.04,
+      "range_pos": 22.1,
+      "volume_ratio": 0.05,
+      "reasons": [
+        "较前一交易日下跌 3.32%（-3.12 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-near-recent-024520092.html"
+      },
+      {
+        "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+        "link": "https://finance.yahoo.com/energy/articles/oil-prices-fall-slightly-trump-015746713.html"
+      },
+      {
+        "title": "Oil steadies after 3% jump as Middle East attacks threaten supplies",
+        "link": "https://finance.yahoo.com/energy/articles/oil-steadies-3-jump-middle-015613754.html"
+      },
+      {
+        "title": "Industry Surveys Point To Higher Oil for Longer",
+        "link": "https://finance.yahoo.com/energy/articles/industry-surveys-point-higher-oil-010000552.html"
       }
     ]
   }
