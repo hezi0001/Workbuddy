@@ -1,56 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "updated_at": "2026-12-20T01:20:35Z",
-    "wti": {
-      "close": 81.25,
-      "prev": 81.51,
-      "chg_pct": -0.32,
-      "chg_abs": -0.26,
-      "drop_streak": 1,
-      "ma20_dev": -0.67,
-      "range_pos": 18.4,
-      "volume_ratio": 0.31,
-      "reasons": [
-        "较前一交易日下跌 0.32%（-0.26 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 90.02,
-      "prev": 89.66,
-      "chg_pct": 0.4,
-      "chg_abs": 0.36,
-      "drop_streak": 0,
-      "ma20_dev": -0.69,
-      "range_pos": 19.9,
-      "volume_ratio": 0.77,
-      "reasons": [
-        "较前一交易日上涨 0.40%（+0.36 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。"
-      ]
-    },
-    "news": [
-      {
-        "title": "‘We’re Buying This AI Dip’: Tom Lee Explains Why He’s Not Waiting for a ‘Needlessly’ Hawkish Fed Despite an Ongoing ‘Buyer Strike’",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/buying-ai-dip-tom-lee-223004858.html"
-      },
-      {
-        "title": "“Jet Fuel Spike Is Masking Some of the Profitability”: Delta Is Down 15% From Its July High. Time to Buy?",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/jet-fuel-spike-masking-profitability-220701050.html"
-      },
-      {
-        "title": "Berkshire Hathaway Collects $600 Million a Year in Chevron Dividends. Retirees Can Build the Same Paycheck With $300,000",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-collects-600-million-180725311.html"
-      },
-      {
-        "title": "Why BCA says we are seeing the end of the real asset bull market",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/why-bca-says-seeing-end-175120335.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-21",
     "updated_at": "2026-12-21T01:30:33Z",
     "wti": {
@@ -261,6 +210,60 @@
       {
         "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
         "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "updated_at": "2026-12-25T02:43:52Z",
+    "wti": {
+      "close": 80.93,
+      "prev": 81.29,
+      "chg_pct": -0.44,
+      "chg_abs": -0.36,
+      "drop_streak": 2,
+      "ma20_dev": -0.98,
+      "range_pos": 17.3,
+      "volume_ratio": 0.34,
+      "reasons": [
+        "较前一交易日下跌 0.44%（-0.36 美元）。",
+        "已连续 2 个交易日走低，短期弱势延续。",
+        "处于近两月价格区间低位，下方空间相对有限。",
+        "成交量明显萎缩，市场观望情绪浓。"
+      ]
+    },
+    "brent": {
+      "close": 88.22,
+      "prev": 90.65,
+      "chg_pct": -2.68,
+      "chg_abs": -2.43,
+      "drop_streak": 2,
+      "ma20_dev": -2.43,
+      "range_pos": 14.7,
+      "volume_ratio": 0.68,
+      "reasons": [
+        "较前一交易日下跌 2.68%（-2.43 美元）。",
+        "已连续 2 个交易日走低，短期弱势延续。",
+        "当前价格低于 20 日均线约 2.4%，短线偏弱。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Investors feel holiday cheer, but how long will the good times last?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/investors-feel-holiday-cheer-long-164402258.html"
+      },
+      {
+        "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+        "link": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+      },
+      {
+        "title": "BC-OILS",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200016009.html"
+      },
+      {
+        "title": "Dollar Slips as Stocks Rally and Crude Prices Fall",
+        "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-slips-stocks-rally-crude-195730025.html"
       }
     ]
   }
