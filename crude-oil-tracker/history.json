@@ -1,58 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "updated_at": "2026-12-22T03:27:54Z",
-    "wti": {
-      "close": 81.48,
-      "prev": 81.94,
-      "chg_pct": -0.56,
-      "chg_abs": -0.46,
-      "drop_streak": 1,
-      "ma20_dev": -0.34,
-      "range_pos": 19.3,
-      "volume_ratio": 0.02,
-      "reasons": [
-        "较前一交易日下跌 0.56%（-0.46 美元）。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 88.39,
-      "prev": 90.61,
-      "chg_pct": -2.45,
-      "chg_abs": -2.22,
-      "drop_streak": 1,
-      "ma20_dev": -2.33,
-      "range_pos": 15.1,
-      "volume_ratio": 0.03,
-      "reasons": [
-        "较前一交易日下跌 2.45%（-2.22 美元）。",
-        "当前价格低于 20 日均线约 2.3%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-lead-next-big-wave-021543292.html"
-      },
-      {
-        "title": "Oil holds gains as Middle East shipping attacks fuel supply concerns",
-        "link": "https://finance.yahoo.com/energy/articles/oil-holds-gains-middle-east-020611161.html"
-      },
-      {
-        "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
-        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html"
-      },
-      {
-        "title": "Suncor Energy (TSX:SU) Sets Record 2027 Targets After A Buying Opportunity Or Priced In",
-        "link": "https://finance.yahoo.com/energy/articles/suncor-energy-tsx-su-sets-001240500.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-23",
     "updated_at": "2026-12-23T02:48:53Z",
     "wti": {
@@ -261,6 +208,57 @@
       {
         "title": "Here’s Why Did Parnassus Investments Exited Marsh & McLennan (MRSH) Despite Rebound",
         "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-parnassus-investments-exited-150408955.html"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "updated_at": "2026-12-27T01:49:07Z",
+    "wti": {
+      "close": 80.93,
+      "prev": 81.29,
+      "chg_pct": -0.44,
+      "chg_abs": -0.36,
+      "drop_streak": 2,
+      "ma20_dev": -0.98,
+      "range_pos": 17.3,
+      "volume_ratio": 0.8,
+      "reasons": [
+        "较前一交易日下跌 0.44%（-0.36 美元）。",
+        "已连续 2 个交易日走低，短期弱势延续。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "brent": {
+      "close": 90.8,
+      "prev": 90.65,
+      "chg_pct": 0.17,
+      "chg_abs": 0.15,
+      "drop_streak": 0,
+      "ma20_dev": 0.28,
+      "range_pos": 22.1,
+      "volume_ratio": 0.8,
+      "reasons": [
+        "较前一交易日上涨 0.17%（+0.15 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "news": [
+      {
+        "title": "Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?",
+        "link": "https://finance.yahoo.com/energy/articles/chevron-vs-enbridge-energy-stock-192002097.html"
+      },
+      {
+        "title": "Better High-Yield Dividend Stock: Murphy Oil vs. Kraft Heinz",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/better-high-yield-dividend-stock-182015615.html"
+      },
+      {
+        "title": "Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?",
+        "link": "https://finance.yahoo.com/energy/articles/enbridge-vs-occidental-petroleum-energy-154045299.html"
+      },
+      {
+        "title": "Global Dividends Are Paying Off for This Top Janus Henderson Fund",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/global-dividends-paying-off-top-143000410.html"
       }
     ]
   }
