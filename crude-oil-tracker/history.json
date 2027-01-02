@@ -1,59 +1,5 @@
 [
   {
-    "date": "2026-12-28",
-    "updated_at": "2026-12-28T02:19:19Z",
-    "wti": {
-      "close": 80.53,
-      "prev": 80.93,
-      "chg_pct": -0.49,
-      "chg_abs": -0.4,
-      "drop_streak": 3,
-      "ma20_dev": -1.31,
-      "range_pos": 15.9,
-      "volume_ratio": 0.04,
-      "reasons": [
-        "较前一交易日下跌 0.49%（-0.40 美元）。",
-        "已连续 3 个交易日走低，短期弱势延续。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "brent": {
-      "close": 87.71,
-      "prev": 90.8,
-      "chg_pct": -3.4,
-      "chg_abs": -3.09,
-      "drop_streak": 1,
-      "ma20_dev": -2.71,
-      "range_pos": 13.2,
-      "volume_ratio": 0.06,
-      "reasons": [
-        "较前一交易日下跌 3.40%（-3.09 美元）。",
-        "当前价格低于 20 日均线约 2.7%，短线偏弱。",
-        "处于近两月价格区间低位，下方空间相对有限。",
-        "成交量明显萎缩，市场观望情绪浓。"
-      ]
-    },
-    "news": [
-      {
-        "title": "‘Take the Money and Run’: Steve Hanke’s Blunt Advice to Venezuela on Oil Before Its 303 Billion Barrel Reserves Become 'Worthless'",
-        "link": "https://finance.yahoo.com/energy/articles/money-run-steve-hanke-blunt-223004833.html"
-      },
-      {
-        "title": "4 Dividend Stocks Retirees Should Own in the Final Week of the Year",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/4-dividend-stocks-retirees-own-170050090.html"
-      },
-      {
-        "title": "EOG Resources or RLI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-rli-only-pick-160908102.html"
-      },
-      {
-        "title": "Energy Stocks Are Up 43% And Still The Cheapest",
-        "link": "https://finance.yahoo.com/energy/articles/energy-stocks-43-still-cheapest-155507870.html"
-      }
-    ]
-  },
-  {
     "date": "2026-12-29",
     "updated_at": "2026-12-29T04:22:01Z",
     "wti": {
@@ -262,6 +208,55 @@
       {
         "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?",
         "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-31-221404885.html"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "updated_at": "2027-01-02T02:51:49Z",
+    "wti": {
+      "close": 80.87,
+      "prev": 76.36,
+      "chg_pct": 5.91,
+      "chg_abs": 4.51,
+      "drop_streak": 0,
+      "ma20_dev": 0.35,
+      "range_pos": 23.5,
+      "volume_ratio": 0.78,
+      "reasons": [
+        "较前一交易日上涨 5.91%（+4.51 美元）。",
+        "处于近两月价格区间低位，下方空间相对有限。"
+      ]
+    },
+    "brent": {
+      "close": 90.33,
+      "prev": 87.03,
+      "chg_pct": 3.79,
+      "chg_abs": 3.3,
+      "drop_streak": 0,
+      "ma20_dev": 1.12,
+      "range_pos": 33.1,
+      "volume_ratio": 0.91,
+      "reasons": [
+        "较前一交易日上涨 3.79%（+3.30 美元）。"
+      ]
+    },
+    "news": [
+      {
+        "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+        "link": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
+      },
+      {
+        "title": "How Investors Are Reacting To Cenovus Energy Stock (TSX:CVE) Record Production Outlook",
+        "link": "https://finance.yahoo.com/energy/articles/investors-reacting-cenovus-energy-stock-001114771.html"
+      },
+      {
+        "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html"
+      },
+      {
+        "title": "What Bharat Petroleum (NSEI:BPCL) Bears Saw Before The Fall",
+        "link": "https://finance.yahoo.com/energy/articles/bharat-petroleum-nsei-bpcl-bears-210709654.html"
       }
     ]
   }
